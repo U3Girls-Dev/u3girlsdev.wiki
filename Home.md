@@ -1,0 +1,13 @@
+# U3女子チーム開発プロジェクト
+
+## Gitのアカウント情報
+### リモートリポジトリ
+HTTPS://https://github.com/U3Girls-Dev/u3girlsdev.git
+
+## 開発環境構築手順
+* 言語: PHP 5系
+* IDE: Eclipse Pleiades All in One (PHP版Full Edition)
+* Tortoise Git (Git用管理ツール)
+* GitHub (プロジェクト・ソースコード管理用)
+* CakePHP3.4
+[CakePHP](https://cakephp.org/jp)
