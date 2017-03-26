@@ -13,5 +13,5 @@ HTTPS://https://github.com/U3Girls-Dev/u3girlsdev.git
 [Tortoise git導入手順参考](http://www.aise.ics.saitama-u.ac.jp/~gotoh/HowToInstallTortoiseGit.html)
 * GitHub (プロジェクト・ソースコード管理用)
 * CakePHP3.4
-[CakePHP](https://cakephp.org/jp)
+[CakePHPインストール](https://cakephp.org/jp)
 * sandbox (自社開発部のサーバ。ディレクトリを1つ頂いてます。)
