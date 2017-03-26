@@ -15,3 +15,4 @@ HTTPS://https://github.com/U3Girls-Dev/u3girlsdev.git
 * CakePHP3.4
 [CakePHPインストール](https://cakephp.org/jp)
 * sandbox (自社開発部のサーバ。ディレクトリを1つ頂いてます。)
+* WinSCP (チームの勉強会で使ってるやつです。sandboxにファイルをアップするために使います)
